@@ -59,7 +59,7 @@ My focus is on **Full Stack Development, AI integrations, and product-driven eng
 <img src="https://img.shields.io/badge/Instagram-333333?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
-<a href="https://shubhhh.site">
+<a href="https://shubhhh.in">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
